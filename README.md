@@ -64,7 +64,7 @@ npx @vscode/vsce package
 
 ## 👤 Author
 
-Created by **Hussein Abourida** - [Portfolio](https://vercel.app)
+Created by **Hussein Abourida** - [Portfolio](https://husseinabourida.vercel.app)
 
 ---
 
