@@ -2,53 +2,53 @@
   "name": "Nightfall",
   "type": "dark",
   "colors": {
-    "editor.background": "#0a0e17",
-    "editor.foreground": "#d8e2f3",
-    "editorLineNumber.foreground": "#36435e",
+    "editor.background": "#0c0e14",
+    "editor.foreground": "#e2e8f0",
+    "editorLineNumber.foreground": "#3f4654",
     "editorLineNumber.activeForeground": "#7dd3fc",
     "editorCursor.foreground": "#38bdf8",
-    "editor.selectionBackground": "#1e3a5f80",
-    "editor.lineHighlightBackground": "#11182799",
-    "editorWidget.background": "#0d1320",
-    "editorWidget.border": "#1e293b",
+    "editor.selectionBackground": "#26304288",
+    "editor.lineHighlightBackground": "#14172099",
+    "editorWidget.background": "#10131a",
+    "editorWidget.border": "#1f2430",
 
-    "activityBar.background": "#070a12",
+    "activityBar.background": "#080a0f",
     "activityBar.foreground": "#e2e8f0",
-    "activityBar.inactiveForeground": "#475569",
+    "activityBar.inactiveForeground": "#525b6e",
     "activityBarBadge.background": "#38bdf8",
-    "activityBarBadge.foreground": "#070a12",
+    "activityBarBadge.foreground": "#080a0f",
 
-    "sideBar.background": "#080c14",
-    "sideBar.foreground": "#94a3b8",
-    "sideBar.border": "#161f30",
+    "sideBar.background": "#0a0c11",
+    "sideBar.foreground": "#9ca3af",
+    "sideBar.border": "#181c26",
     "sideBarTitle.foreground": "#e2e8f0",
 
-    "titleBar.activeBackground": "#070a12",
+    "titleBar.activeBackground": "#080a0f",
     "titleBar.activeForeground": "#cbd5e1",
-    "titleBar.inactiveBackground": "#070a12",
+    "titleBar.inactiveBackground": "#080a0f",
 
-    "statusBar.background": "#070a12",
-    "statusBar.foreground": "#94a3b8",
-    "statusBar.border": "#161f30",
+    "statusBar.background": "#080a0f",
+    "statusBar.foreground": "#9ca3af",
+    "statusBar.border": "#181c26",
 
-    "tab.activeBackground": "#0a0e17",
+    "tab.activeBackground": "#0c0e14",
     "tab.activeForeground": "#f8fafc",
     "tab.activeBorderTop": "#38bdf8",
-    "tab.inactiveBackground": "#070a12",
-    "tab.inactiveForeground": "#64748b",
-    "tab.border": "#161f30",
+    "tab.inactiveBackground": "#080a0f",
+    "tab.inactiveForeground": "#6b7280",
+    "tab.border": "#181c26",
 
-    "panel.background": "#080c14",
-    "panel.border": "#161f30",
-    "terminal.background": "#080c14",
-    "terminal.foreground": "#d8e2f3",
+    "panel.background": "#0a0c11",
+    "panel.border": "#181c26",
+    "terminal.background": "#0a0c11",
+    "terminal.foreground": "#e2e8f0",
 
-    "list.activeSelectionBackground": "#16243d",
+    "list.activeSelectionBackground": "#1c2230",
     "list.activeSelectionForeground": "#f8fafc",
-    "list.hoverBackground": "#111b2e",
+    "list.hoverBackground": "#141822",
 
-    "input.background": "#0f172a",
-    "input.border": "#1e293b",
+    "input.background": "#12151e",
+    "input.border": "#222736",
     "input.foreground": "#f1f5f9",
     "focusBorder": "#38bdf866"
   },
@@ -57,7 +57,7 @@
       "name": "Comments",
       "scope": ["comment", "punctuation.definition.comment"],
       "settings": {
-        "foreground": "#526380",
+        "foreground": "#5c667a",
         "fontStyle": "italic"
       }
     },
@@ -134,7 +134,7 @@
       "name": "Operators & Punctuation",
       "scope": ["keyword.operator", "punctuation"],
       "settings": {
-        "foreground": "#7c93b8"
+        "foreground": "#8492a6"
       }
     }
   ]

@@ -2,7 +2,7 @@
   "name": "nightfall-snow",
   "displayName": "Nightfall Snow",
   "description": "A deep midnight dark theme with toggleable falling snow in your editor.",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "publisher": "husseinabourida17-hue",
   "repository": {
     "type": "git",
@@ -29,16 +29,6 @@
         "label": "Nightfall OLED (Pitch Black)",
         "uiTheme": "vs-dark",
         "path": "./themes/Nightfall-OLED-color-theme.json"
-      },
-      {
-        "label": "Nightfall OLED (Pitch Black)",
-        "uiTheme": "vs-dark",
-        "path": "./themes/Nightfall-OLED-color-theme.json"
-      },
-      {
-        "label": "Nightfall Twilight",
-        "uiTheme": "vs-dark",
-        "path": "./themes/Nightfall-Twilight-color-theme.json"
       }
     ],
     "commands": [
@@ -63,17 +53,17 @@
     "test": "vscode-test"
   },
   "devDependencies": {
+    "@types/vscode": "^1.146.0",
     "@types/mocha": "^10.0.10",
     "@types/node": "24.x",
-    "@types/vscode": "^1.146.0",
-    "@vscode/test-cli": "^0.0.15",
-    "@vscode/test-electron": "^3.0.0",
-    "@vscode/vsce": "^4.1.1",
-    "esbuild": "^0.28.1",
+    "@vscode/vsce": "^3.3.2",
+    "typescript-eslint": "^8.61.1",
     "eslint": "^10.5.0",
+    "esbuild": "^0.28.1",
     "npm-run-all": "^4.1.5",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.61.1"
+    "@vscode/test-cli": "^0.0.15",
+    "@vscode/test-electron": "^3.0.0"
   },
   "overrides": {
     "diff": "^8.0.4",
