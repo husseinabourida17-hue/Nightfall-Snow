@@ -33,62 +33,79 @@ export function activate(context: vscode.ExtensionContext) {
     return Boolean(currentTheme && currentTheme.startsWith("Nightfall"));
   };
 
+  const renderSnow = (editor: vscode.TextEditor) => {
+    const ranges = editor.visibleRanges;
+    if (!ranges.length) {
+      return;
+    }
+
+    // Map each particle into the visible ranges, skipping folded lines.
+    const count = ranges.reduce((sum, r) => sum + r.end.line - r.start.line + 1, 0);
+    const wholeFileFits = ranges.length === 1 && count === editor.document.lineCount;
+    const decorations: vscode.DecorationOptions[] = [];
+    for (const ball of balls) {
+      if (ball.y < 0 || ball.y >= 100) {
+        continue;
+      }
+      const row = ball.y * count / 100;
+      let remaining = Math.floor(row);
+      let anchor = ranges[0].start;
+      let top = `${ball.y.toFixed(2)}vh`;
+      if (!wholeFileFits) {
+        for (const range of ranges) {
+          const length = range.end.line - range.start.line + 1;
+          if (remaining < length) {
+            anchor = remaining === 0 ? range.start : new vscode.Position(range.start.line + remaining, 0);
+            break;
+          }
+          remaining -= length;
+        }
+        top = `${((row % 1) * 100).toFixed(1)}%`;
+      }
+
+      const left = ball.x + Math.sin(tick + ball.swayOffset) * 1.5;
+      decorations.push({
+        range: new vscode.Range(anchor, anchor),
+        renderOptions: {
+          before: {
+            contentText: "",
+            width: `${ball.size}px`,
+            height: `${ball.size}px`,
+            backgroundColor: `rgba(186, 230, 253, ${ball.opacity})`,
+            textDecoration: `none; position: absolute; border-radius: 50%; left: ${left.toFixed(2)}vw; top: ${top}; pointer-events: none; z-index: 9999; box-shadow: 0 0 ${ball.size + 4}px rgba(125, 211, 252, 0.55);`,
+          },
+        },
+      });
+    }
+    editor.setDecorations(snowDecoration, decorations);
+  };
+
   const startSnow = () => {
     if (snowTimer) {
       return;
     }
     isSnowing = true;
-
     snowTimer = setInterval(() => {
-      if (!vscode.window.state.focused) {
+      if (!vscode.window.state.focused || !vscode.window.visibleTextEditors.length) {
         return;
       }
-
-      const editors = vscode.window.visibleTextEditors;
-      if (editors.length === 0) {
-        return;
-      }
-
       tick += 0.05;
-
-      const computedBalls = balls.map((b) => {
-        b.y += b.speed;
-        if (b.y > 102) {
-          b.y = -2;
-          b.x = Math.random() * 100;
+      for (const ball of balls) {
+        ball.y += ball.speed;
+        if (ball.y > 102) {
+          ball.y = -2;
+          ball.x = Math.random() * 100;
         }
-        const swayX = b.x + Math.sin(tick + b.swayOffset) * 1.5;
-        return { ...b, swayX };
-      });
-
-      for (const editor of editors) {
-        const visibleRange = editor.visibleRanges[0];
-        if (!visibleRange) {
-          continue;
-        }
-
-        const anchorPos = new vscode.Position(visibleRange.start.line, 0);
-
-        const decorations: vscode.DecorationOptions[] = computedBalls.map(
-          (b) => ({
-            range: new vscode.Range(anchorPos, anchorPos),
-            renderOptions: {
-              before: {
-                contentText: "",
-                width: `${b.size}px`,
-                height: `${b.size}px`,
-                backgroundColor: `rgba(186, 230, 253, ${b.opacity})`,
-                borderRadius: "50%",
-                textDecoration: `none; position: fixed; left: ${b.swayX.toFixed(2)}vw; top: ${b.y.toFixed(2)}vh; pointer-events: none; z-index: 9999; box-shadow: 0 0 ${b.size + 4}px rgba(125, 211, 252, 0.55);`,
-              },
-            },
-          }),
-        );
-
-        editor.setDecorations(snowDecoration, decorations);
       }
+      vscode.window.visibleTextEditors.forEach(renderSnow);
     }, 33);
   };
+
+  const scrollListener = vscode.window.onDidChangeTextEditorVisibleRanges(({ textEditor }) => {
+    if (isSnowing) {
+      renderSnow(textEditor);
+    }
+  });
 
   const stopSnow = () => {
     isSnowing = false;
@@ -128,7 +145,7 @@ export function activate(context: vscode.ExtensionContext) {
     },
   );
 
-  context.subscriptions.push(toggleCmd, themeListener, snowDecoration);
+  context.subscriptions.push(toggleCmd, themeListener, scrollListener, snowDecoration);
 }
 
 export function deactivate() {
