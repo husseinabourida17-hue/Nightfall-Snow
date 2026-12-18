@@ -50,7 +50,7 @@
     "input.background": "#0a0c11",
     "input.border": "#1f2430",
     "input.foreground": "#f1f5f9",
-    "editorGroup.emptyBackground": "#0c0c0c",
+    "editorGroup.emptyBackground": "#080808",
     "menu.background": "#000000",
     "dropdown.background": "#000000",
     "dropdown.listBackground": "#000000",
