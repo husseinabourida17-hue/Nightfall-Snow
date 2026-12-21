@@ -2,11 +2,11 @@
   "name": "nightfall-snow",
   "displayName": "Nightfall Snow",
   "description": "A deep midnight dark theme with toggleable falling snow in your editor.",
-  "version": "0.0.9",
+  "version": "0.0.13",
   "publisher": "husseinabourida17-hue",
   "repository": {
     "type": "git",
-    "url": "https://github.com"
+    "url": "https://github.com/husseinabourida17-hue/nightfall.git"
   },
   "engines": {
     "vscode": "^1.146.0"
@@ -21,12 +21,12 @@
   "contributes": {
     "themes": [
       {
-        "label": "Nightfall",
+        "label": "Nightfall Snow",
         "uiTheme": "vs-dark",
         "path": "./themes/Nightfall-color-theme.json"
       },
       {
-        "label": "Nightfall OLED (Pitch Black)",
+        "label": "Nightfall Snow-OLED",
         "uiTheme": "vs-dark",
         "path": "./themes/Nightfall-OLED-color-theme.json"
       }

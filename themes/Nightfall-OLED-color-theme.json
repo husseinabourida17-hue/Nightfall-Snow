@@ -1,5 +1,5 @@
 {
-  "name": "Nightfall OLED (Pitch Black)",
+  "name": "Nightfall Snow-OLED",
   "type": "dark",
   "colors": {
     "editor.background": "#000000",
@@ -50,7 +50,7 @@
     "input.background": "#0a0c11",
     "input.border": "#1f2430",
     "input.foreground": "#f1f5f9",
-    "editorGroup.emptyBackground": "#080808",
+    "editorGroup.emptyBackground": "#000000",
     "menu.background": "#000000",
     "dropdown.background": "#000000",
     "dropdown.listBackground": "#000000",

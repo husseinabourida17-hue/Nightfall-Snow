@@ -1,16 +1,16 @@
-# ❄️ Nightfall — Midnight Dark Theme & Falling Snow for VS Code
+# ❄️ Nightfall Snow — Midnight Dark Theme & Falling Snow for VS Code
 
-**Nightfall** is a sleek, high-contrast winter dark theme for Visual Studio Code featuring two carefully tuned dark background variants and smooth, toggleable falling snow right inside your editor.
+**Nightfall Snow** is a sleek, high-contrast winter dark theme for Visual Studio Code featuring two carefully tuned dark background variants and smooth, toggleable falling snow right inside your editor.
 
-Designed for long coding sessions in **TypeScript, React, Next.js, Node.js, and C++**, Nightfall pairs deep midnight tones with crisp icy-cyan, frost-blue, lavender, and warm amber syntax highlights.
+Designed for long coding sessions in **TypeScript, React, Next.js, Node.js, and C++**, Nightfall Snow pairs midnight indigo with lavender keywords, pastel blue functions and mint strings. The OLED variant retains its original syntax colors on pure black.
 
 ---
 
 ## ✨ Features
 
 - **🎨 Two Curated Dark Variants:**
-  - **Nightfall** — Deep midnight-blue (`#0a0e17`) for a calm, low-strain coding environment.
-  - **Nightfall OLED (Pitch Black)** — True `#000000` pitch-black background built for OLED displays and maximum contrast.
+  - **Nightfall Snow** — Midnight indigo (`#191b34`) for a calm, low-strain coding environment.
+  - **Nightfall Snow-OLED** — True `#000000` pitch-black background built for OLED displays and maximum contrast.
 - **❄️ Smooth Falling Snow:** Gently drifting, softly glowing snowballs rendered at 30 FPS with minimal CPU and RAM usage.
 - **⚡ Lightweight & Fast:** Bundled with `esbuild` so your editor stays snappy.
 
@@ -22,11 +22,11 @@ Designed for long coding sessions in **TypeScript, React, Next.js, Node.js, and 
 
 1. Open the Command Palette (`Ctrl + Shift + P` on Windows/Linux, `Cmd + Shift + P` on macOS).
 2. Search for **Preferences: Color Theme** (`Ctrl + K Ctrl + T`).
-3. Select **Nightfall** or **Nightfall OLED (Pitch Black)**.
+3. Select **Nightfall Snow** or **Nightfall Snow-OLED**.
 
 ### 2. Toggle Falling Snow
 
-Falling snow starts automatically when a **Nightfall** theme is active. You can turn it on or off anytime:
+Falling snow starts automatically when a **Nightfall Snow** theme is active. You can turn it on or off anytime:
 
 1. Open the Command Palette (`Ctrl + Shift + P` / `Cmd + Shift + P`).
 2. Run **`Nightfall: Toggle Falling Snow`**.
@@ -37,13 +37,13 @@ Falling snow starts automatically when a **Nightfall** theme is active. You can 
 
 | Role                      | Color              | Hex       |
 | :------------------------ | :----------------- | :-------- |
-| **Background (Midnight)** | Deep Midnight Blue | `#0a0e17` |
+| **Background (Midnight)** | Deep Midnight Blue | `#191b34` |
 | **Background (OLED)**     | True Pitch Black   | `#000000` |
-| **Functions & Accents**   | Frost Sky Blue     | `#38bdf8` |
-| **Types & Classes**       | Ice Cyan           | `#67e8f9` |
-| **Keywords**              | Winter Lavender    | `#c084fc` |
-| **Strings**               | Mint Frost         | `#6ee7b7` |
-| **Numbers & Constants**   | Warm Amber         | `#fbbf24` |
+| **Functions & Accents**   | Frost Sky Blue     | `#87cfff` |
+| **Types & Classes**       | Ice Cyan           | `#79dfeb` |
+| **Keywords**              | Winter Lavender    | `#c2adff` |
+| **Strings**               | Mint Frost         | `#92dec3` |
+| **Numbers & Constants**   | Warm Amber         | `#ffce8a` |
 
 ---
 
